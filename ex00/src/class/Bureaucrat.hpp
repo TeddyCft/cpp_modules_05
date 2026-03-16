@@ -21,6 +21,7 @@ class Bureaucrat
 
 	//// Canonical forms ////
 	Bureaucrat(std::string name, int grade);
+	Bureaucrat(void);
 	Bureaucrat(const Bureaucrat &copy);
 	Bureaucrat &operator=(const Bureaucrat &og);
 	~Bureaucrat(void);
@@ -31,7 +32,7 @@ class Bureaucrat
 		public:
 
 		virtual const char *what() const throw()
-		{ return ("This bureaucrat's grade is too low"); }
+		{ return ("Grade is too low"); }
 	}	;
 
 	class GradeTooHighException : public std::exception
@@ -39,7 +40,7 @@ class Bureaucrat
 		public:
 
 		virtual const char *what() const throw()
-		{ return ("This bureaucrat's grade is too high"); }
+		{ return ("Grade is too high"); }
 	}	;
 }	;
 

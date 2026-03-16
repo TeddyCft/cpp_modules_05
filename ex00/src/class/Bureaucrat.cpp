@@ -1,10 +1,9 @@
 #include "Bureaucrat.hpp"
 
 //Copy constructor
-Bureaucrat::Bureaucrat(const Bureaucrat &copy) : _name(copy._name)
+Bureaucrat::Bureaucrat(const Bureaucrat &copy) : _name(copy.getName())
 { *this = copy ; }
 
-//Default constructor
 Bureaucrat::Bureaucrat(std::string name, int grade) : _name(name), _grade(grade)
 {
 	if (grade > 150)
@@ -12,6 +11,12 @@ Bureaucrat::Bureaucrat(std::string name, int grade) : _name(name), _grade(grade)
 	if (grade < 1)
 		throw Bureaucrat::GradeTooHighException();
 	std::cout << "-- created\n" << *this << "\n--\n\n";
+}
+
+//Default constructor
+Bureaucrat::Bureaucrat(void) : _name("John Doe"), _grade(150)
+{
+	std::cout << "-- created default bureaucrat\n" << *this << "\n--\n\n";
 }
 
 //Destructor
@@ -47,6 +52,6 @@ void	Bureaucrat::lowerGrade(void)
 
 std::ostream &operator<<(std::ostream &os, const Bureaucrat bureaucrat)
 {
-	os << "<" << bureaucrat.getName() << ">, bureaucrat grade <" << bureaucrat.getGrade() << ">."; 
+	os << bureaucrat.getName() << ", bureaucrat grade " << bureaucrat.getGrade() << "."; 
 	return (os);
 }
