@@ -3,7 +3,7 @@
 MAKEFLAGS += --no-print-directory
 QUIET = 	
 
-NAME =	ex01
+NAME =	ex02
 INCLUDES =	./includes ./src/class
 CC = $(QUIET) c++
 FLAGS = -Wall -Wextra -Werror -std=c++98 -g3
@@ -45,6 +45,7 @@ $(OBJ_DIR) :
 
 clean :			
 				$(QUIET) rm -rf $(OBJ_DIR)
+				$(QUIET) -rm -f ./src/crop_shrubbery
 				
 fclean : 		clean
 				$(QUIET) rm -f $(NAME)

@@ -22,8 +22,8 @@ class AForm
 	int			getSignGrade() const;
 
 	//// methods
-	virtual void beSigned(class Bureaucrat bureaucrat) const = 0;
-	virtual void beExecuted(std::string target, class Bureaucrat bureaucrat) const = 0;
+	virtual void beSigned(class Bureaucrat &bureaucrat) = 0;
+	virtual void beExecuted(std::string target, class Bureaucrat &bureaucrat) = 0;
 
 	//// canonical form
 	AForm(void);

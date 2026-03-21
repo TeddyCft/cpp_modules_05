@@ -10,8 +10,8 @@ class ShrubberyCreationForm : public AForm
 
 	public:
 
-	void beSigned(class Bureaucrat bureaucrat);
-	void beExecuted(std::string target, class Bureaucrat bureaucrat);
+	void beSigned(class Bureaucrat &bureaucrat);
+	void beExecuted(std::string target, class Bureaucrat &bureaucrat);
 
 	ShrubberyCreationForm(void);
 	ShrubberyCreationForm(const ShrubberyCreationForm &copy);

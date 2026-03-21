@@ -10,8 +10,8 @@ class RobotomyRequestForm : public AForm
 
 	public:
 
-	void beSigned(class Bureaucrat bureaucrat);
-	void beExecuted(std::string target, class Bureaucrat bureaucrat);
+	void beSigned(class Bureaucrat &bureaucrat);
+	void beExecuted(std::string target, class Bureaucrat &bureaucrat);
 
 	RobotomyRequestForm(void);
 	RobotomyRequestForm(const RobotomyRequestForm &copy);

@@ -21,14 +21,14 @@ RobotomyRequestForm	&RobotomyRequestForm::operator=(const RobotomyRequestForm &o
 	return (*this);
 }
 
-void RobotomyRequestForm::beSigned(Bureaucrat bureaucrat)
+void RobotomyRequestForm::beSigned(Bureaucrat &bureaucrat)
 {
 	if (bureaucrat.getGrade() > 72)
 		throw AForm::GradeTooLowException();
 	this->setSigned(true);
 }
 
-void RobotomyRequestForm::beExecuted(std::string target, Bureaucrat bureaucrat)
+void RobotomyRequestForm::beExecuted(std::string target, Bureaucrat &bureaucrat)
 {
 	if (bureaucrat.getGrade() > 45)
 		throw AForm::GradeTooLowException();

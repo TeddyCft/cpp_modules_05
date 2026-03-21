@@ -10,8 +10,8 @@ class PresidentialPardonForm : public AForm
 
 	public:
 
-	void beSigned(class Bureaucrat bureaucrat);
-	void beExecuted(std::string target, class Bureaucrat bureaucrat);
+	void beSigned(class Bureaucrat &bureaucrat);
+	void beExecuted(std::string target, class Bureaucrat &bureaucrat);
 
 	PresidentialPardonForm(void);
 	PresidentialPardonForm(const PresidentialPardonForm &copy);

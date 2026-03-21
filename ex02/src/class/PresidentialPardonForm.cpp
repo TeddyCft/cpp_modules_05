@@ -20,16 +20,16 @@ PresidentialPardonForm	&PresidentialPardonForm::operator=(const PresidentialPard
 	return (*this);
 }
 
-void PresidentialPardonForm::beSigned(Bureaucrat bureaucrat)
+void PresidentialPardonForm::beSigned(Bureaucrat &bureaucrat)
 {
 	if (bureaucrat.getGrade() > 25)
 		throw AForm::GradeTooLowException();
 	this->setSigned(true);
 }
 
-void PresidentialPardonForm::beExecuted(std::string target, Bureaucrat bureaucrat)
+void PresidentialPardonForm::beExecuted(std::string target, Bureaucrat &bureaucrat)
 {
 	if (bureaucrat.getGrade() > 5)
 		throw AForm::GradeTooLowException();
-	std::cout << target << "has been pardoned by Zaphod Beeblebrox." << std::endl;
+	std::cout << target << " has been pardoned by Zaphod Beeblebrox." << std::endl;
 }

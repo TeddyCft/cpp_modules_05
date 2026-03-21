@@ -21,14 +21,14 @@ ShrubberyCreationForm	&ShrubberyCreationForm::operator=(const ShrubberyCreationF
 	return (*this);
 }
 
-void ShrubberyCreationForm::beSigned(Bureaucrat bureaucrat)
+void ShrubberyCreationForm::beSigned(Bureaucrat &bureaucrat)
 {
 	if (bureaucrat.getGrade() > 145)
 		throw AForm::GradeTooLowException();
 	this->setSigned(true);
 }
 
-void ShrubberyCreationForm::beExecuted(std::string target, Bureaucrat bureaucrat)
+void ShrubberyCreationForm::beExecuted(std::string target, Bureaucrat &bureaucrat)
 {
 	if (bureaucrat.getGrade() > 137)
 		throw AForm::GradeTooLowException();
